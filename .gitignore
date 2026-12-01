@@ -1,0 +1,7 @@
+notebook/manifest.json
+**/features_3class.csv
+**/*_predictions_*.csv
+**/*_metrics_*.json
+**/*_confusion_matrix_*.png
+__pycache__/
+.ipynb_checkpoints/
